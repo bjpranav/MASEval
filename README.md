@@ -20,6 +20,11 @@ MASEval is an evaluation library that provides a unified interface for benchmark
 
 Analogous to pytest for testing or MLflow for ML experimentation, MASEval focuses exclusively on evaluation infrastructure. It does not implement agents, define multi-agent communication protocols, or turn LLMs into agents. Instead, it wraps existing agent systems via simple adapters, orchestrates the evaluation lifecycle (setup, execution, measurement, teardown), and provides lifecycle hooks for tracing, logging, and metrics collection. This separation allows researchers to compare different agent architectures apples-to-apples across frameworks, while maintaining full control over their agent implementations.
 
+> **[Partial reproduction of the ACL 2026 paper](./REPRODUCTION.md)**
+>
+> This fork tested Gemini 3 Flash and Claude Haiku 4.5 across three frameworks and six domains.
+> Of 108 runs, 101 produced scores. The report compares the sample with the published results and explains the missing scores.
+
 ## Why MASEval?
 
 Compare multi-agent evaluation frameworks across key capabilities.
