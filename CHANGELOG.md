@@ -9,6 +9,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- [Partial reproduction of the ACL 2026 paper](./REPRODUCTION.md) with scores for two models across three frameworks, task counts and limitations.
+
 ### Changed
 
 ### Fixed
